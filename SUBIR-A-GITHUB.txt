@@ -1,0 +1,20 @@
+PASOS EXACTOS
+=============
+1. En tu repo GitHub, entra en Code.
+2. Pulsa "Add file" > "Upload files".
+3. Arrastra TODOS los archivos y carpetas de este ZIP
+   a la zona de subida (incluida la carpeta .github).
+   NO subas el ZIP: sube su CONTENIDO en la raiz.
+4. Commit changes.
+5. PestaÃ±a Actions > "VillagePilot Pro Windows Build".
+6. Cuando este en verde, descarga el artefacto
+   "VillagePilotPro-Windows-x64".
+7. Descomprime y abre VillagePilotPro.exe.
+
+SI APARECE "Get started with GitHub Actions"
+===========================================
+Significa que .github no se subio. Solucion:
+- Actions > "set up a workflow yourself"
+- Renombra el archivo a .github/workflows/build-exe.yml
+- Pega el contenido de .github/workflows/build-exe.yml
+- Commit changes.
